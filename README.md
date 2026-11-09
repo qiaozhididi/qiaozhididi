@@ -6,6 +6,8 @@
 
 ### 项目经验：
 
+<li>Next + Nest + GCP全家桶认证凭证校验平台全栈开发</li>
+
 <li>Python + FastAPI + Uvicorn + LangGraph + LLM 的 RAG 知识库开发</li>
 
 <li>Nuxt + Node + Prisma + Joi + pgsql Vue全栈开发。</li>
